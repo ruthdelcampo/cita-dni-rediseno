@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-inter: "Inter", -apple-system, system-ui, sans-serif;
+  --font-serif: "Source Serif 4", Georgia, serif;
+}
+
+html, body { height: 100%; }
+body {
+  background: theme(colors.canvas);
+  color: theme(colors.ink.DEFAULT);
+  -webkit-font-smoothing: antialiased;
+  font-family: var(--font-inter);
+}
+
+/* Print styles for justificante PDF */
+@media print {
+  .no-print { display: none !important; }
+}
